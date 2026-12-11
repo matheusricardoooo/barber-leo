@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEO — Master Barber | Precision Cuts &amp; Grooming</title>
+  <meta name="description" content="Leo — Independent master barber specializing in precision skin fades, classic scissor cuts, and bespoke beard grooming. Book directly on WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom subtle pointer ring (desktop) -->
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Intro Curtain -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-mark">
+        <span class="monogram">L</span>
+        <span class="intro-word">LEO <em>BARBER</em></span>
+      </div>
+      <div class="intro-line"><span></span></div>
+      <p class="intro-tag">Precision · Craft · Style</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand" aria-label="Leo Master Barber Home">
+      <span class="brand-emblem">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M11 9.5L21 22.5M21 9.5L11 22.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="10.5" cy="22.5" r="2.2" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="21.5" cy="22.5" r="2.2" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>LEO</strong>
+        <small>Master Barber</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About Leo</a>
+      <a href="#cuts">Signature Cuts</a>
+      <a href="#services">Menu</a>
+      <a href="#schedule">Schedule</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="studio-pill" id="studioPill" title="Current chair availability">
+        <span class="dot"></span>
+        <span class="pill-text">Checking...</span>
+      </div>
+      <a href="#schedule" class="btn btn-brass btn-sm magnetic">
+        <span>Book Now</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge hero-anim">
+            <span class="badge-line"></span>
+            <span>Private Studio · By Appointment Only</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Sharp Cuts.</span></span>
+            <span class="line-mask"><span class="line-inner"><em>Tailored</em> to You.</span></span>
+          </h1>
+
+          <p class="hero-desc hero-anim">
+            I’m <strong>Leo</strong> — an independent master barber dedicated to unhurried craftsmanship,
+            surgical fades, and classic scissor work. One chair, zero rush, and a cut that grows out as clean as day one.
+          </p>
+
+          <div class="hero-cta hero-anim">
+            <a href="#schedule" class="btn btn-whatsapp magnetic">
+              <svg viewBox="0 0 24 24" class="wa-icon" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.16.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+              <span>Schedule via WhatsApp</span>
+            </a>
+            <a href="#cuts" class="btn btn-outline magnetic">
+              <span>Explore Cuts</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-metrics hero-anim">
+          <div class="metric">
+            <strong class="counter" data-target="9" data-suffix="+">0</strong>
+            <span>Years Behind the Chair</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric">
+            <strong class="counter" data-target="6500" data-suffix="+">0</strong>
+            <span>Precision Cuts Delivered</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric">
+            <strong>5.0 ★</strong>
+            <span>Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-bar"><i></i></span>
+      </a>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Skin Fades</span><i>◆</i>
+        <span>Scissor Architecture</span><i>◆</i>
+        <span>Beard Sculpting</span><i>◆</i>
+        <span>Hot Towel Shaves</span><i>◆</i>
+        <span>Razor Line-Ups</span><i>◆</i>
+        <span>One-on-One Craft</span><i>◆</i>
+        <span>Skin Fades</span><i>◆</i>
+        <span>Scissor Architecture</span><i>◆</i>
+        <span>Beard Sculpting</span><i>◆</i>
+        <span>Hot Towel Shaves</span><i>◆</i>
+        <span>Razor Line-Ups</span><i>◆</i>
+        <span>One-on-One Craft</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="portrait-card">
+            <img src="img/barber-leo.jpg" alt="Leo, master barber holding shears in his studio" loading="lazy" />
+            <div class="portrait-caption">
+              <span>Leo Vance</span>
+              <small>Founder &amp; Master Barber</small>
+            </div>
+          </div>
+          <div class="floating-seal">
+            <svg viewBox="0 0 120 120" class="seal-svg" aria-hidden="true">
+              <defs>
+                <path id="sealCircle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+              </defs>
+              <text>
+                <textPath href="#sealCircle" startOffset="0%">MASTER BARBER • CRAFT &amp; PRECISION • EST. 2017 • </textPath>
+              </text>
+            </svg>
+            <span class="seal-center">L</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow reveal">01 / About Leo</p>
+          <h2 class="section-title reveal">One barber.<br /><em>Obsessive</em> attention to every detail.</h2>
+          <p class="lead reveal">
+            A great haircut isn’t rushed in fifteen minutes on an assembly line. It starts with understanding your head shape, hair growth pattern, and daily routine.
+          </p>
+          <p class="body-copy reveal">
+            After nearly a decade mastering traditional English scissor work and modern razor fading across boutique shops, I opened my private studio to deliver an unhurried, one-on-one grooming experience. Every appointment includes a thorough consultation, hot towel finish, and styling advice you can actually use at home.
+          </p>
+
+          <div class="pillars reveal">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Tailored Consultation</h3>
+                <p>Mapped to your crown, bone structure, and personal style—never a cookie-cutter template.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Japanese Steel &amp; Care</h3>
+                <p>Hand-honed shears, fresh blades every client, and premium small-batch grooming products.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Zero Wait Time</h3>
+                <p>Direct WhatsApp booking means your chair is ready the moment you step in, with espresso or cold brew on the house.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-foot reveal">
+            <a href="#schedule" class="btn btn-brass magnetic"><span>Book Your Chair</span></a>
+            <div class="signature-block">
+              <span class="sig-script">Leo Vance</span>
+              <small>Independent Barber · Private Chair</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE CUTS / EXAMPLES SECTION -->
+    <section class="cuts section" id="cuts">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow reveal">02 / Lookbook</p>
+            <h2 class="section-title reveal">Signature <em>Cuts</em></h2>
+          </div>
+          <p class="section-sub reveal">
+            Browse real styles from Leo’s chair. Click any cut to inspect the craft up close, or hit <strong>Book This Cut</strong> to pre-fill your WhatsApp appointment instantly.
+          </p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal" id="filterBar" role="tablist" aria-label="Filter haircut examples">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Styles</button>
+          <button class="filter-btn" data-filter="fade" role="tab" aria-selected="false">Fades</button>
+          <button class="filter-btn" data-filter="classic" role="tab" aria-selected="false">Classic &amp; Scissor</button>
+          <button class="filter-btn" data-filter="beard" role="tab" aria-selected="false">Beard &amp; Shave</button>
+          <span class="filter-pill" id="filterPill" aria-hidden="true"></span>
+        </div>
+
+        <!-- Gallery Grid (populated cleanly via JS for interactive filter + lightbox + booking sync) -->
+        <div class="cuts-grid" id="cutsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES & PRICING STRIP -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="services-layout">
+          <div class="services-intro">
+            <p class="eyebrow reveal">03 / Service Menu</p>
+            <h2 class="section-title reveal">Clear Menu.<br /><em>No Surprises.</em></h2>
+            <p class="body-copy reveal">
+              Every service includes a tailored consultation, precision finish with a straight razor neck clean-up, warm towel refresh, and styling with matte clay or pomade.
+            </p>
+            <div class="included-tags reveal">
+              <span>✓ Style Consultation</span>
+              <span>✓ Hot Towel Finish</span>
+              <span>✓ Neck Razor Clean-Up</span>
+              <span>✓ Complimentary Espresso</span>
+            </div>
+          </div>
+
+          <ul class="price-list reveal" id="priceList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT TESTIMONIALS -->
+    <section class="testimonials section">
+      <div class="container">
+        <p class="eyebrow center reveal">04 / Word of Mouth</p>
+        <h2 class="section-title center reveal">Trusted by <em>Regulars</em></h2>
+
+        <div class="reviews-track reveal" id="reviewsTrack">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“Best skin fade I’ve ever had. Leo takes his time, actually listens, and even two weeks later the blend still looks clean.”</p>
+            <footer>
+              <span class="rev-init">DM</span>
+              <div><strong>Daniel Mercer</strong><small>Regular · Every 2 weeks</small></div>
+            </footer>
+          </article>
+          <article class="review-card featured">
+            <div class="review-stars">★★★★★</div>
+            <p>“Booking straight on WhatsApp is effortless, the studio feels calm and refined, and my beard has never been shaped this accurately.”</p>
+            <footer>
+              <span class="rev-init">CR</span>
+              <div><strong>Carlos Rivera</strong><small>Cut &amp; Beard Sculpt</small></div>
+            </footer>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“I switched to a medium scissor cut and was nervous about losing length. Leo nailed the texture on the first visit. Worth every dollar.”</p>
+            <footer>
+              <span class="rev-init">NK</span>
+              <div><strong>Nathaniel Kim</strong><small>Scissor Flow Cut</small></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULING VIA WHATSAPP SECTION -->
+    <section class="schedule section" id="schedule">
+      <div class="container schedule-grid">
+        <div class="schedule-info">
+          <p class="eyebrow reveal">05 / Appointments</p>
+          <h2 class="section-title reveal">Book your cut<br />on <em>WhatsApp.</em></h2>
+          <p class="body-copy reveal">
+            Skip slow booking apps and passwords. Pick your service, preferred day, and time slot right here—then tap once to send your pre-filled appointment request directly to Leo on WhatsApp.
+          </p>
+
+          <div class="studio-details reveal">
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div>
+                <strong>Studio Location</strong>
+                <p>418 Mercer Ave, Suite 2B — Downtown Arts District</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <strong>Studio Hours</strong>
+                <p>Tue – Fri: 09:00 – 20:00<br />Saturday: 09:00 – 18:00 · Sun &amp; Mon: Closed</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L4 20l1.1-4.2A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Direct WhatsApp Line</strong>
+                <p id="displayPhone">+1 (555) 019-2834 · Replies within 15 min</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive WhatsApp Booking Card -->
+        <form class="booking-card reveal" id="bookingForm" novalidate>
+          <div class="booking-top">
+            <div>
+              <span class="booking-kicker">Instant Request</span>
+              <h3>Reserve Leo’s Chair</h3>
+            </div>
+            <span class="wa-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.16.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+              WhatsApp
+            </span>
+          </div>
+
+          <!-- Step 1: Service -->
+          <div class="form-group">
+            <label for="serviceSelect">1. Choose Service / Cut</label>
+            <div class="select-wrap">
+              <select id="serviceSelect" required></select>
+            </div>
+          </div>
+
+          <!-- Step 2: Date -->
+          <div class="form-group">
+            <label for="dateInput">2. Preferred Date</label>
+            <div class="quick-days" id="quickDays" aria-label="Quick date selection"></div>
+            <input type="date" id="dateInput" required />
+          </div>
+
+          <!-- Step 3: Time Slot -->
+          <div class="form-group">
+            <label>3. Preferred Time</label>
+            <div class="time-slots" id="timeSlots" role="radiogroup" aria-label="Preferred time slots"></div>
+          </div>
+
+          <!-- Step 4: Name & Notes -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">4. Your Name</label>
+              <input type="text" id="clientName" placeholder="e.g. Alex Carter" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="clientNotes">Notes (optional)</label>
+              <input type="text" id="clientNotes" placeholder="e.g. mid fade, keep length on top" />
+            </div>
+          </div>
+
+          <!-- Live WhatsApp Message Preview -->
+          <div class="wa-preview" id="waPreview">
+            <div class="wa-preview-head">
+              <span>WhatsApp Message Preview</span>
+              <strong id="summaryPrice">$45 · 45 min</strong>
+            </div>
+            <p id="previewText"></p>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp btn-full magnetic">
+            <svg viewBox="0 0 24 24" class="wa-icon" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.16.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+            <span>Send Booking on WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-emblem">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M11 9.5L21 22.5M21 9.5L11 22.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="10.5" cy="22.5" r="2.2" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="21.5" cy="22.5" r="2.2" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>LEO</strong>
+            <small>Master Barber</small>
+          </span>
+        </a>
+        <p>Independent barbering focused on precision fades, classic scissor work, and tailored grooming.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#about">About Leo</a>
+        <a href="#cuts">Signature Cuts</a>
+        <a href="#services">Service Menu</a>
+        <a href="#schedule">WhatsApp Booking</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#" id="footerWaLink" target="_blank" rel="noopener">WhatsApp Direct</a>
+        <a href="#cuts">Instagram Portfolio</a>
+        <a href="#schedule">Studio Directions</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Leo Master Barber. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Cut Detail Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lb-close" id="lbClose" aria-label="Close preview">✕</button>
+      <div class="lb-media">
+        <img id="lbImg" src="" alt="" />
+      </div>
+      <div class="lb-body">
+        <span class="lb-cat" id="lbCat"></span>
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+        <div class="lb-meta">
+          <div><small>Duration</small><strong id="lbDuration"></strong></div>
+          <div><small>Investment</small><strong id="lbPrice"></strong></div>
+        </div>
+        <button class="btn btn-whatsapp btn-full" id="lbBookBtn">
+          <span>Book This Cut on WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="#schedule" class="fab-wa" id="fabWa" aria-label="Quick book on WhatsApp">
+    <span class="fab-tooltip">Chat with Leo</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.16.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+  </a>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
